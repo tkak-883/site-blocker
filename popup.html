@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>サイトアクセス制御</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>サイトアクセス制御</h1>
+    
+    <div class="section">
+      <h2>ブロックするサイト</h2>
+      <div class="input-group">
+        <input type="text" id="blockInput" placeholder="例: https://instagram.com/*">
+        <button id="addBlock">追加</button>
+      </div>
+      <ul id="blockList" class="rule-list"></ul>
+    </div>
+    
+    <div class="section">
+      <h2>許可するサイト（例外）</h2>
+      <p class="hint">ブロックリストに含まれていても、これらのURLは許可されます</p>
+      <div class="input-group">
+        <input type="text" id="allowInput" placeholder="例: https://instagram.com/stories">
+        <button id="addAllow">追加</button>
+      </div>
+      <ul id="allowList" class="rule-list"></ul>
+    </div>
+    
+    <div class="examples">
+      <h3>使い方の例</h3>
+      <ul>
+        <li><strong>https://instagram.com/*</strong> - instagram.com全体をブロック</li>
+        <li><strong>https://instagram.com/stories</strong> - /storiesのみ許可</li>
+        <li><strong>https://youtube.com/watch</strong> - /watchで始まるページをブロック</li>
+      </ul>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
